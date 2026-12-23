@@ -1,0 +1,6 @@
+nom = input("Entrez votre nom : ")
+age = int(input("Entrez votre âge : "))
+filliere = input("Entrez votre filière : ")
+print("Bienvenue,", nom, "!")
+print("Vous avez", age, "ans.")
+print("Vous êtes en", filliere, ".")
